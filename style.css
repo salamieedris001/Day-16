@@ -202,7 +202,7 @@ footer{
         gap: 15px;
     }
     .gallery{
-        grid-template-columns: repeat(autofit, minmax(220px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     }
     .gallery-item.featured{
         grid-column: span 1;
