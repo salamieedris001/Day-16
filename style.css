@@ -108,6 +108,7 @@ body{
 .gallery{
     display: grid;
     /*Three equal colums*/
+    grid-template-columns: repeat(3, 1fr);
     color: white;
     gap: 16px;
     max-width: 1100px;
@@ -128,6 +129,9 @@ body{
     display: block;
     transition: transform 0.4s ease;
 }
+.gallery-item:last-child{
+        grid-column: span 3;
+    }
 .gallery-item:hover img{
     transform: scale(1.05);
 }
@@ -182,6 +186,9 @@ footer{
 @media (max-width: 768px){
     .gallery{
         grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .gallery-item:last-child{
+        grid-column: span 2;
     }
     .gallery-item.featured{
         grid-column: span 2;
