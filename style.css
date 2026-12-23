@@ -156,7 +156,7 @@ body{
 }
 /*Featured Image*/
 .gallery-item.featured{
-    grid-column: span 1;
+    grid-column: span 2;
 }
 .gallery-item.featured img{
     height: 300px;
